@@ -1,38 +1,65 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Para Ti ✨</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Amor Eterno ❤️✨</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Música de fondo -->
-    <audio autoplay loop>
-        <source src="musica/amar y el querer.mp3" type="audio/mpeg">
-    </audio>
+  <!-- Música de fondo -->
+  <audio autoplay loop>
+    <source src="musica/pasarela.mp3" type="audio/mpeg">
+  </audio>
 
-    <div class="container">
-        <h1>Un pequeño detalle para ti...</h1>
-        
-        <p class="mensaje">
-            No sé si el destino existe...  
-            pero desde que apareciste, me gusta más la idea.  
-        </p>
+  <!-- Corazones flotando -->
+  <div class="hearts"></div>
 
-        <div class="fotos">
-            <img src="img/foto1.jpg" alt="Imagen 1">
-            <img src="img/foto2.jpg" alt="Imagen 2">
+  <div class="container">
+    <h1 class="titulo">Para la Reina de mi Corazón ❤️</h1>
+    
+    <p class="mensaje">
+      Desde que llegaste a mi vida, entendí que el amor verdadero no es algo que se busca, 
+      sino algo que nos encuentra en el momento perfecto.  
+      Tú eres mi razón de sonreír, mi paz en los días difíciles,  
+      y el regalo más hermoso que la vida me pudo dar.  
+      Prometo cuidarte, apoyarte y amarte en cada instante,  
+      porque contigo descubrí que la eternidad empieza en un "te quiero".
+    </p>
+
+    <!-- Carrusel -->
+    <div class="carousel">
+      <div class="slides">
+        <div class="slide active"><img src="img/fer.jpg" alt="Imagen 1"></div>
+        <div class="slide"><img src="img/fer1.jpg" alt="Imagen 2"></div>
+        <div class="slide"><img src="img/fer2.jpg" alt="Imagen 3"></div>
+        <div class="slide"><img src="img/fer3.jpg" alt="Imagen 4"></div>
+        <div class="slide"><img src="img/fer4.jpg" alt="Imagen 5"></div>
+        <div class="slide"><img src="img/fer6.jpg" alt="Imagen 6"></div>
+        <div class="slide">
+          <video autoplay muted loop>
+            <source src="img/fer5.mp4" type="video/mp4">
+          </video>
         </div>
+        <div class="slide"><img src="img/feer7.jpg" alt="Imagen 8"></div>
+      </div>
 
-        <p class="frase">
-            "A veces las personas llegan a nuestra vida para cambiarnos  
-            de maneras que aún no entendemos..."
-        </p>
-
-        <button onclick="alert('Quiero seguir conociéndote ❤️')">
-            Descubre más...
-        </button>
+      <!-- Botones de navegación -->
+      <button class="prev">&#10094;</button>
+      <button class="next">&#10095;</button>
     </div>
+
+    <p class="frase">
+      "Si el amor tuviera un rostro, sería el tuyo;  
+      si la felicidad tuviera un nombre, sería el tuyo;  
+      y si mi corazón tuviera un destino, sin duda, serías tú."
+    </p>
+
+    <button onclick="alert('Te amo más de lo que las palabras pueden decir ❤️✨')">
+      Descubre cuánto te amo 💕
+    </button>
+  </div>
+
+  <script src="scrip.js"></script>
 </body>
 </html>
